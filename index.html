@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinical Decision Support Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Pulsing Update Marquee -->
+    <div class="update-banner">
+        <div class="marquee">
+            <span>🔴 CLINICAL UPDATES 🔴 AHA 2026 Logic Live • New Hospital Contract Signed • 🔴 CLINICAL UPDATES 🔴 AHA 2026 Logic Live • New Hospital Contract Signed • 🔴 CLINICAL UPDATES 🔴 AHA 2026 Logic Live • New Hospital Contract Signed</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <button id="menu-btn" class="menu-btn" aria-label="Open Menu">
+            <i data-lucide="menu"></i>
+        </button>
+        <h1 class="logo">PORTAL<span class="neon-text">.HUD</span></h1>
+        <div class="spacer"></div>
+    </header>
+
+    <!-- Slide-out Sidebar (Drawer) -->
+    <div id="drawer-overlay" class="drawer-overlay"></div>
+    <nav id="drawer" class="drawer">
+        <div class="drawer-header">
+            <h2>ECOSYSTEM</h2>
+            <button id="close-btn" class="close-btn" aria-label="Close Menu">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <div class="drawer-content">
+            <div class="menu-section">
+                <h3>Apps</h3>
+                <a href="#" class="menu-item"><i data-lucide="activity"></i> ACLS - CodeVector app</a>
+                <a href="#" class="menu-item locked"><i data-lucide="lock"></i> Syndrome Management</a>
+            </div>
+            <div class="menu-section">
+                <h3>User Academy</h3>
+                <a href="#" class="menu-item"><i data-lucide="play-circle"></i> Instructional Videos</a>
+                <a href="#" class="menu-item"><i data-lucide="file-text"></i> PDF Protocols</a>
+            </div>
+            <div class="menu-section">
+                <h3>Account</h3>
+                <a href="#" class="menu-item"><i data-lucide="user"></i> My Profile</a>
+                <a href="#" class="menu-item"><i data-lucide="credit-card"></i> Subscription</a>
+                <a href="#" class="menu-item"><i data-lucide="building"></i> Hospital Licenses</a>
+            </div>
+            <div class="menu-section">
+                <h3>Support</h3>
+                <a href="#" class="menu-item"><i data-lucide="help-circle"></i> Help Center</a>
+                <a href="#" class="menu-item"><i data-lucide="alert-triangle"></i> Clinical Disclaimer</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- ACLS Section -->
+        <section class="card acls-section">
+            <div class="card-header">
+                <h2>ACLS CODEVECTOR</h2>
+                <span class="badge active">ACTIVE</span>
+            </div>
+            <div class="video-container">
+                <!-- YouTube Video Embed -->
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Instructional Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            <button id="launch-acls-btn" class="primary-btn pulse">
+                <i data-lucide="zap"></i> LAUNCH ACLS ALGORITHM
+            </button>
+        </section>
+
+        <!-- Syndrome Section -->
+        <section class="card syndrome-section">
+            <div class="card-header">
+                <h2>SYNDROME MANAGEMENT</h2>
+                <span class="badge locked-badge">IN DEV</span>
+            </div>
+            <div class="split-layout">
+                <div class="video-placeholder">
+                    <i data-lucide="video-off"></i>
+                    <span>Instructional Video <br>(Coming Soon)</span>
+                </div>
+                <div class="action-container">
+                    <button class="secondary-btn locked" disabled>
+                        <i data-lucide="lock"></i> SYNDROME
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
